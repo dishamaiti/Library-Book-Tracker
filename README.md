@@ -37,7 +37,7 @@ Library-Book-Tracker/
 
 1. Clone the repository
 git clone https://github.com/dishamaiti/Library-Book-Tracker.git
-2. cd library-book-tracker
+2. cd Library-Book-Tracker
 
 How to Run
 1. Install dependencies:
