@@ -19,11 +19,10 @@ This application allows users to manage books with basic CRUD operations.
 - MongoDB  
 - HTML & CSS  
 
----
-
+```
 ##📂 Project Structure
 Library-Book-Tracker/
-│
+
 ├── app.py
 ├── requirements.txt
 ├── README.md
@@ -31,12 +30,13 @@ Library-Book-Tracker/
 │ ├── index.html
 │ ├── add.html
 │ ├── view.html
+```
 
 ---
 ##⚙️ Installation & Setup
 
 1. Clone the repository
-git clone https://github.com/dishamaiti/library-book-tracker.git
+git clone https://github.com/dishamaiti/Library-Book-Tracker.git
 cd library-book-tracker
 
 How to Run
